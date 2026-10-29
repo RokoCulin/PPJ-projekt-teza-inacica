@@ -211,7 +211,6 @@ while index < len(pravila):
     pravila[index]["Automat"] = automat
     index += 1
 
-
 direktorij = os.path.join(os.path.dirname(os.path.abspath(__file__)), "analizator")
 os.makedirs(direktorij, exist_ok=True)
 with open(os.path.join(direktorij, "tablica.pkl"), "wb") as datoteka:
