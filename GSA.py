@@ -339,8 +339,8 @@ def tablica_novo_stanje(dka_prijelazi):
             tablica.append({"stanje": prijelaz["stanje"], "znak": prijelaz["znak"], "akcija": f"Stavi({prijelaz['novo_stanje']})"}) 
     return tablica
 
-tablica_akcija_ = tablica_akcija()
-tablica_novo_stanje_ = tablica_novo_stanje()
+tablica_akcija_ = tablica_akcija(dka_stanja, dka_prijelazi)
+tablica_novo_stanje_ = tablica_novo_stanje(dka_prijelazi)
 
 #ispis u ./analizator/tablica1.pkl
 
